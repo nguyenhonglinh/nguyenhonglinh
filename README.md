@@ -1,18 +1,41 @@
-<h1 align="center">Hi 👋, I'm Linh Hong Nguyen</h1>
-<h3 align="center">A passionate frontend developer from Vietnam</h3>
+<div align="center">
+  <h1>Linh Hong Nguyen</h1>
+  <p><b>AI-Native Architect | Agentic Engineering | Full-Stack Production</b></p>
+  <p><i>"I don't just write code. I orchestrate intelligence."</i></p>
+</div>
 
-- 👨‍💻 All of my projects are available at [https://github.com/nguyenhonglinh](https://github.com/nguyenhonglinh)
+<br/>
 
-- 💬 Ask me about **Frontend development, React, Vue, GSAP, and how to create smooth web animations.**
+### ✦ The Paradigm Shift
 
-- 📫 How to reach me **nguyenhonglinh.hus@gmail.com**
+The era of manual boilerplate is over. As an **AI-Native Software Architect**, my focus has shifted from merely writing syntax to designing robust systems. I collaborate seamlessly with advanced coding agents (Cursor, Copilot, custom LLM pipelines) to multiply engineering output. My deep technical expertise is now dedicated to **high-level architecture, production resilience, and end-to-end full-stack design.**
 
-- ⚡ Fun fact **I think I am funny!**
+My background spans from crafting hyper-optimized, pixel-perfect frontend experiences to architecting the infrastructure and AI pipelines that power them. I don't build features; I build complete ecosystems.
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-</p>
+### ✦ Current Engineering Focus
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
+*   **Agentic Workflows:** Designing systems built alongside and for AI agents. Utilizing models not just as autocomplete tools, but as autonomous collaborators in the software lifecycle.
+*   **Full-Stack Architecture:** Architecting cohesive systems where modern, high-performance UIs seamlessly integrate with robust backend services and LLM inference engines.
+*   **Production Engineering:** Ensuring AI-driven applications are not just impressive local demos, but scalable, reliable, and observable production-grade software.
 
+### ✦ Core Competencies & Arsenal
+
+| Domain | Focus Areas & Technologies |
+| :--- | :--- |
+| **AI & Orchestration** | Agentic Frameworks, LLM Integration, RAG Architectures, Prompt Engineering |
+| **System Architecture** | Microservices, Event-Driven Architecture, Full-Stack Design (Node.js/TS) |
+| **Production & Infra** | Docker, Kubernetes, Cloud Native (AWS/GCP), CI/CD, Observability |
+| **UI/UX Engineering** | State-of-the-art Web Animations (GSAP), React/Next.js, Design Systems |
+
+### ✦ Engineering Philosophy
+
+1.  **AI as a Multiplier:** Agents generate the baseline; engineering intuition dictates the architecture and edge cases.
+2.  **Full-Cycle Ownership:** From the database schema to the frontend micro-interactions, I own the entire vertical slice of the product.
+3.  **Production is the Ultimate Filter:** An elegant algorithm means nothing if it cannot survive high-traffic, real-world environments.
+
+---
+
+<div align="center">
+  <p>Collaborating to build the next generation of AI-integrated products.</p>
+  <code>nguyenhonglinh.hus@gmail.com</code>
+</div>
